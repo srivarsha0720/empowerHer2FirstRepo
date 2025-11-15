@@ -1,0 +1,60 @@
+body{
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+#navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    border-bottom: 1px solid black;
+}
+#navbar div{
+display: flex;
+gap: 20px;
+}
+#navbar button{
+    background: #ff5f5f;
+    color: white;
+    padding: 8px 20px;
+    border: none;
+    cursor: pointer;
+}
+.section-title{
+    margin-left: 30px;
+}
+.top-grid .card{
+    background: #e43f3f;
+    color: white;
+    text-align: center;
+    padding: 15px;
+
+}
+.card img{
+    width: 140px;
+    display: block;
+    margin: auto;
+    
+}
+.card button{
+    margin-top: 10px;
+    padding: 5px 15px;
+    border: none;
+
+}
+.mid-grid{
+display: grid;
+grid-template-columns: repeat(4,ifr);
+gap: 25px;
+padding: 20px 30px;
+
+}
+.mid-card{
+    border: 1px solid gray;
+    text-align: center;
+    padding: 15px;
+
+}
+.mid-card img{
+    width: 40px;
+}
