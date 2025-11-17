@@ -1,0 +1,48 @@
+body {
+    background-color: #fafafa;
+    font-family: Arial, sans-serif;
+}
+
+.heading {
+    text-align: center;
+    margin: 20px 0;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+/* Background strip like screenshot */
+.wrapper {
+    width: 90%;
+    margin: auto;
+    padding: 40px 0;
+    background-color: #e8f4f8;
+    border-radius: 20px;
+}
+
+/* Grid layout */
+.grid {
+    width: 80%;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(10, 1fr);
+    gap: 25px;
+}
+
+/* Logo card */
+.logo-box {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.15);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 120px;
+}
+
+/* Logo */
+.logo-box img {
+    max-width: 80%;
+    max-height: 60px;
+    object-fit: contain;
+}
