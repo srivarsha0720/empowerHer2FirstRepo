@@ -1,6 +1,13 @@
-let arr=[1,2,3,4,5]
-for(let i=0;arr.length;i++){
-    if(arr[i]%2==0){
-        console.log(arr[1])
+function isPrime(num) {
+    if (num < 2) return false;
+    for (let i = 2; i <= Math.sqrt(num); i++) {
+        if (num % i === 0) return false;
     }
+    return true;
 }
+
+function evenodd(num) {
+    return num % 2 === 0 ? "even" : "odd";
+}
+console.log(isPrime(6));
+console.log(evenodd(6));
